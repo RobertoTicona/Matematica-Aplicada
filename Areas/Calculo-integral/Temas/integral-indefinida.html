@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>La Integral Indefinida | Cálculo Integral</title>
+  <link rel="stylesheet" href="../../../Estilos/temas.css" />
+  <!-- Usaremos MathJax para mostrar fórmulas matemáticas -->
+  <script>
+    MathJax = {
+      tex: { inlineMath: [['$', '$'], ['\\(', '\\)']] },
+      svg: { fontCache: 'global' }
+    };
+  </script>
+  <script src="https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-svg.js"></script>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <h1>La Integral Indefinida</h1>
+      <p class="subtitulo">Tema de estudio - Cálculo Integral</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <!-- Descripción general -->
+    <section id="descripcion">
+      <h2>Introducción</h2>
+      <p>
+        La <strong>integral indefinida</strong> representa la operación inversa de la derivada.
+        A partir de una función derivada, busca obtener la función original o una familia de funciones
+        que difieren solo en una constante. En otras palabras, si
+        \( F'(x) = f(x) \), entonces:
+      </p>
+    </section>
+
+    <!-- Contenedor especial para fórmulas -->
+    <section id="formulas">
+      <h2>Definición matemática</h2>
+      <div class="formula">
+        $$ \int f(x)\,dx = F(x) + C $$
+      </div>
+      <p class="nota">
+        donde \( C \) es la <em>constante de integración</em>, y representa el conjunto de todas las posibles primitivas
+        de la función \( f(x) \).
+      </p>
+    </section>
+
+    <!-- Ejemplo -->
+    <section id="ejemplo">
+      <h2>Ejemplo</h2>
+      <p>Si \( f(x) = 2x \), entonces su integral indefinida es:</p>
+      <div class="formula">
+        $$ \int 2x\,dx = x^2 + C $$
+      </div>
+      <p>ya que la derivada de \( x^2 + C \) es \( 2x \).</p>
+    </section>
+
+    <!-- Volver -->
+    <div class="volver">
+      <a href="../calculo-integral.html" class="boton-volver">⟵ Volver al área de Cálculo Integral</a>
+    </div>
+  </main>
+
+  <footer>
+    <p>© 2025 Matemática Aplicada y Teórica | Lic. Jesús Roberto Ticona Parisaca</p>
+  </footer>
+</body>
+</html>
